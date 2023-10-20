@@ -6,12 +6,19 @@ Realizar a instalação de um servidor Oracle Linux 8.x em uma virtual box.
 Para ativar: Entra na BIOS da sua maquina e ativa ela. Com a virtualização ativada segue para o segundo passo.
 
 2.Baixe e instale o Virtual Box a cessando : “virtualbox.org”. 
+
 3. Abra o Virtual Box e clique em "Novo" para criar uma nova máquina virtual.
+
 4. Dê um nome para a máquina virtual (no meu caso: VM01).
+
 5. Selecione "Linux" como o tipo e "Oracle (64-bit)" como a versão.
+
 Aloque a quantidade de memória RAM desejada. Recomenda-se pelo menos 2 GB. Mas no meu caso por limitação de memoria não conseguia reservar o mínimo. deixei 1.8 GB. 
+
 6. Crie um disco rígido virtual (O meu criado foi de 100gb).
+
 7. Na máquina virtual recém-criada na lista e clique em "Configurações". Vá para a seção "Sistema" e aumente a ordem de inicialização para que o CD/DVD-ROM esteja no topo da lista. Vá para a seção "Armazenamento" e, na controladora SATA, clique no ícone do CD/DVD e selecione "Escolha um arquivo de disco ótico virtual". Selecione o arquivo ISO do Oracle Linux 8.x que você baixou anteriormente.
+
 8. Aguarde ate a instalação terminar. depois disso inicia a sua maquina virtual.
 
 DESAFIO 2
