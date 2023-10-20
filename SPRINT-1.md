@@ -15,6 +15,7 @@ Aloque a quantidade de memória RAM desejada. Recomenda-se pelo menos 2 GB. Mas 
 8. Aguarde ate a instalação terminar. depois disso inicia a sua maquina virtual.
 
 DESAFIO 2
+
 Reinstalar a VM sem interface gráfica, instalar uma nova VM, configurar IP fixo nos dois servidores, criar um NFS do servidor 1 para o servidor 2. 
 
 1.Para instalar uma nova Maquina virtual segue os mesmo passos acima.
@@ -54,6 +55,7 @@ sudo mount -t nfs (Ip da maquina1:/pasta criada na maquina2.
 
 
 DESAFIO 3
+
 Na VM01 - Instalar o Mariadb, na VM02 - Instalar o Wordpress, no NFS salvar os estaticos do wordpress.
 
 INSTALAR MARIADB NA VM1.
